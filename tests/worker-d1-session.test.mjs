@@ -14,7 +14,7 @@ await build({
 		utils: join(root, "worker-utils.ts"),
 		context: join(root, "src/lib/d1-session-context.ts"),
 		// The D1 connector holds the cookie and session rules; worker-utils only delegates to it.
-		connector: join(root, "external/db-d1/src/platform.ts"),
+		connector: join(root, "packages/plugin-db-d1/src/platform.ts"),
 	},
 	outdir: outDir,
 	outExtension: { ".js": ".mjs" },
